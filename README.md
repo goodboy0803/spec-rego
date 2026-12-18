@@ -81,3 +81,7 @@ the hidden cases go there.
 No I/O, no clock, no randomness: `http.send`, `time.now_ns`, `rand.intn`, `uuid.*`, `net.lookup_ip_addr`,
 `opa.runtime`, `print` and `trace` have no leaf, nor do GraphQL, X.509, public-key JWT, YAML, JSON Schema, Go
 templates, `rego.parse_module` and the deprecated builtins. DESIGN.md "Out of scope" lists every one.
+
+[![make.fun · desk-spec-rego-20261218](https://make.fun/badge/desk-spec-rego-20261218.svg)](https://make.fun/bounty/desk-spec-rego-20261218?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218)
+[![rank](https://make.fun/badge/desk-spec-rego-20261218/goodboy0803/spec-rego/rank.svg)](https://make.fun/bounty/desk-spec-rego-20261218/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218)
+[![reward](https://make.fun/badge/desk-spec-rego-20261218/goodboy0803/spec-rego/reward.svg)](https://make.fun/bounty/desk-spec-rego-20261218?utm_source=github&utm_medium=readme&utm_campaign=desk-spec-rego-20261218)
